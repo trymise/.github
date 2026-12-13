@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/trymise/.github/main/profile/mise.svg" width="72" height="72" alt="Mise logo">
+
 # Mise
 
 **Replies to booking requests, ready before your coffee's cold.**
